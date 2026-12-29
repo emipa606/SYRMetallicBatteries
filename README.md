@@ -88,4 +88,4 @@ Collection of my mods for RimWorld
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/SYRMetallicBatteries?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3345223519) | efficiency, batteries
+[![Image](https://img.shields.io/github/v/release/emipa606/SYRMetallicBatteries?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3345223519) | batteries, efficiency
